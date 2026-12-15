@@ -40,6 +40,13 @@ Maintained by [MiloPrep](https://www.miloprep.com) under the MIT License.
 
 ---
 
+## Free Printable Reference PDFs (No Sign-Up)
+
+- **[US CMA Part 1 & Part 2 Master Formula Sheet (4-Page PDF)](https://www.miloprep.com/downloads/reference-sheets/cma-formula-sheet.pdf)** — 14 verified Part 1 & Part 2 equations (variances, CVP, ROI/RI, DuPont, CAPM, WACC, NPV, CCC), standard-cost variance Favorable/Adverse cheat table, and IMA 12-domain weights. ([Interactive Part 1 Formulas](https://www.miloprep.com/cma/part-1/formula-sheet))
+- **[CIA Global Internal Audit Standards (GIAS) Quick-Reference Sheet (4-Page PDF)](https://www.miloprep.com/downloads/reference-sheets/cia-gias-quick-reference.pdf)** — All 5 GIAS Domains, all 15 Principles, Three Lines governance map, QAIP 5-year external review rules, Assurance vs. Advisory matrix, and 2025 3-part CIA syllabus weights.
+
+---
+
 ## Free MiloPrep CMA & CIA Resources
 
 - **CMA Hub & Free Practice:** [miloprep.com/cma](https://www.miloprep.com/cma) · [Free CMA Practice](https://www.miloprep.com/free-practice/cma) · [Variance Narratives](https://www.miloprep.com/cma/learn/part-1-flexible-budgets-and-variance-narratives) · [CVP & Operating Leverage](https://www.miloprep.com/cma/learn/part-2-cvp-and-operating-leverage)
